@@ -1,1 +1,0 @@
-&ast; This roadmap is not final and may be changed according to changes in [Sharding 2.0](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ) specification
