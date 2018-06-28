@@ -1,4 +1,4 @@
-# Roadmap
+## Roadmap
 
 ### 3 months. Alpha release: Beacon chain
 
