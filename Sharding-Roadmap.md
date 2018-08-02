@@ -18,7 +18,7 @@ Date        | Action                  | Author
 
 - [ ] **4 weeks. Attesters with primitive signature aggregation**
 
-   Introduce attesters. Update block production and processing with aggregated signature, see [details](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view#Checking-attestation-signatures). With high probability XOR'ed signatures are going to be used as a primitive aggregation scheme. When attestation is ready stubbed fork choice rule will be replaced with a real one.
+   Introduce attesters. Update block production and processing with aggregated signature, see [details](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view#Checking-attestation-signatures). With high probability XOR'ed signatures are going to be used as a primitive aggregation scheme. When attestation is ready, stubbed fork choice rule will be replaced with a real one.
   
 - [ ] **3 weeks. Prototype of network layer**
 
@@ -28,7 +28,7 @@ Date        | Action                  | Author
   
 - [ ] **1 month. Shards with cross-links**
 
-   It's time to add shards and stick them to the Beacon chain. Notaries and cross-links are introduced on this stage. Notaries signature is implemented with a primitive way decribed previously. Look for [details](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view#Checking-partial-crosslink-records) in the spec.
+   It's time to add shards and stick them to the Beacon chain. Notaries and cross-links are introduced in this stage. Notaries signature is implemented with a primitive way decribed previously. Look for [details](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view#Checking-partial-crosslink-records) in the spec.
 
 - [ ] **3 weeks. Full signature aggregation scheme**
 
