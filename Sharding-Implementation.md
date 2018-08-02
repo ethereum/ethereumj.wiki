@@ -4,7 +4,7 @@
 - Beacon chain milestone: https://github.com/ethereum/ethereumj/projects/4
 
 ### Progress
-Each of following sections refers to a corresponding step in the [Roadmap](https://github.com/ethereum/ethereumj/wiki/Sharding-Roadmap).
+Each of following sections refers to a corresponding item of the [Roadmap](https://github.com/ethereum/ethereumj/wiki/Sharding-Roadmap).
 
 #### Main chain validator contract with RANDAO
 Issue | Title | Status | PR 
