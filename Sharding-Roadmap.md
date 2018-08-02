@@ -1,3 +1,9 @@
+#### Change log
+Date        | Action                  | Author
+:---------- | :---------------------- | :---------------
+2018-28-06  | Initial draft           | Mikhail Kalinin
+* * *
+### Timeline:
 ### 3 months. Alpha release: Beacon chain
 
 - **2 weeks. Main chain validator contract with RANDAO**
