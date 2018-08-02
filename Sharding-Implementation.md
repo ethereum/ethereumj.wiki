@@ -3,8 +3,8 @@
 - The codebase: https://github.com/ethereum/ethereumj/tree/research/sharding
 - Beacon chain milestone: https://github.com/ethereum/ethereumj/projects/4
 
-### Progress details
-Each section of progress details meets corresponding step in the [Roadmap](https://github.com/ethereum/ethereumj/wiki/Sharding-Roadmap). Usually, we don't make plans further than current iteration.
+### Progress
+Each of following sections refers to a corresponding step in the [Roadmap](https://github.com/ethereum/ethereumj/wiki/Sharding-Roadmap).
 
 #### Main chain validator contract with RANDAO
 Issue | Title | Status | PR 
