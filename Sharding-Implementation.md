@@ -4,52 +4,20 @@
 - Beacon chain milestone: https://github.com/ethereum/ethereumj/projects/4
 
 ### Progress details
-Each section of progress details meets corresponding step in the [Roadmap](https://github.com/ethereum/ethereumj/wiki/Sharding-Roadmap).
+Each section of progress details meets corresponding step in the [Roadmap](https://github.com/ethereum/ethereumj/wiki/Sharding-Roadmap). Usually, we don't make plans further than current iteration.
 
 #### Main chain validator contract with RANDAO
-<table>
-  <thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/ethereum/ethereumj/issues/1126">RANDAO mechanics</a></td>
-      <td>Done</td>
-      <td><a href="https://github.com/ethereum/ethereumj/pull/1133">#1133</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ethereum/ethereumj/issues/1127">Registration of beacon chain validators</a></td>
-      <td>Done</td>
-      <td><a href="https://github.com/ethereum/ethereumj/pull/1137">#1137</a></td>
-    </tr>
-  </tbody>
-</table>
+Issue | Title | Status | PR 
+:-----|:------|:-------|----
+[1126](https://github.com/ethereum/ethereumj/issues/1126) | RANDAO mechanics | Done | [1133](https://github.com/ethereum/ethereumj/pull/1133)
+[1127](https://github.com/ethereum/ethereumj/issues/1127) | Registration of beacon chain validators | Done | [1137](https://github.com/ethereum/ethereumj/pull/1137)
 
 #### Block proposers
-<table>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/ethereum/ethereumj/issues/1142">Validators shuffling</a></td>
-      <td>To Do</td>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ethereum/ethereumj/issues/1141">Beacon chain block production</a></td>
-      <td>To Do</td>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ethereum/ethereumj/issues/1145">Beacon chain block import</a></td>
-      <td>To Do</td>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ethereum/ethereumj/issues/1143">Beacon chain state transition</a></td>
-      <td>To Do</td>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/ethereum/ethereumj/issues/1144">Beacon chain fork choice rule</a></td>
-      <td>To Do</td>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    </tr>
-  </tbody>
-</table>
+Issue | Title | Status | PR 
+:-----|:------|:-------|----
+[1141](https://github.com/ethereum/ethereumj/issues/1141) | Beacon chain block production | To Do | 
+[1142](https://github.com/ethereum/ethereumj/issues/1142) | Validators shuffling | To Do | 
+[1143](https://github.com/ethereum/ethereumj/issues/1143) | Beacon chain state transition | To Do | 
+[1144](https://github.com/ethereum/ethereumj/issues/1144) | Beacon chain fork choice rule | To Do | 
+[1145](https://github.com/ethereum/ethereumj/issues/1145) | Beacon chain block import | To Do | 
+
