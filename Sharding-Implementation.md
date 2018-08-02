@@ -1,6 +1,6 @@
 ### References
 - Roadmap: https://github.com/ethereum/ethereumj/wiki/Sharding-Roadmap
-- A branch where implementation lives: https://github.com/ethereum/ethereumj/tree/research/sharding
+- Sharding branch: https://github.com/ethereum/ethereumj/tree/research/sharding
 - Beacon chain milestone: https://github.com/ethereum/ethereumj/projects/4
 
 ### Progress details
