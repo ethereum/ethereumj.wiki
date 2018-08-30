@@ -15,9 +15,9 @@ Issue | Title | Status | PR
 #### Block proposers
 Issue | Title | Status | PR 
 :-----|:------|:-------|----
-[1141](https://github.com/ethereum/ethereumj/issues/1141) | Beacon chain block production | To Do | 
+[1141](https://github.com/ethereum/ethereumj/issues/1141) | Beacon chain block production | Done | [1168](https://github.com/ethereum/ethereumj/issues/1168)
 [1142](https://github.com/ethereum/ethereumj/issues/1142) | Validators shuffling | To Do | 
 [1143](https://github.com/ethereum/ethereumj/issues/1143) | Beacon chain state transition | To Do | 
-[1144](https://github.com/ethereum/ethereumj/issues/1144) | Beacon chain fork choice rule | To Do | 
-[1145](https://github.com/ethereum/ethereumj/issues/1145) | Beacon chain block import | To Do | 
+[1144](https://github.com/ethereum/ethereumj/issues/1144) | Beacon chain trivial fork choice | Done | [1156] (https://github.com/ethereum/ethereumj/issues/1156)
+[1145](https://github.com/ethereum/ethereumj/issues/1145) | Beacon chain block import | Done | [1156] (https://github.com/ethereum/ethereumj/issues/1156)
 
