@@ -21,3 +21,12 @@ Issue | Title | Status | PR
 [1144](https://github.com/ethereum/ethereumj/issues/1144) | Beacon chain trivial fork choice | Done | [1156](https://github.com/ethereum/ethereumj/issues/1156)
 [1145](https://github.com/ethereum/ethereumj/issues/1145) | Beacon chain block import | Done | [1156](https://github.com/ethereum/ethereumj/issues/1156)
 
+#### Attesters with primitive signature aggregation
+Issue | Title | Status | PR 
+:-----|:------|:-------|----
+[1190](https://github.com/ethereum/ethereumj/issues/1190) | Trivial signature aggregation | To Do
+[1191](https://github.com/ethereum/ethereumj/issues/1191) | Beacon attester | To Do
+[1192](https://github.com/ethereum/ethereumj/issues/1192) | Propose blocks with attestations | To Do
+[1193](https://github.com/ethereum/ethereumj/issues/1193) | Verify attestations in blocks | To Do
+[1194](https://github.com/ethereum/ethereumj/issues/1194) | Fork choice rule with attestations | To Do
+
