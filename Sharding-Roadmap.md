@@ -3,7 +3,7 @@ Date        | Action                  | Author
 :---------- | :---------------------- | :---------------
 2018-28-06  | Initial draft           | Mikhail Kalinin
 2018-02-08  | Beacon chain section updated according to [Sharding spec v2.1](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view), [Epoch-less Casper FFG](https://ethresear.ch/t/epoch-less-casper-ffg-liveness-safety-argument/2702), [Beacon chain RPJ mini-spec](https://ethresear.ch/t/beacon-chain-casper-ffg-rpj-mini-spec/2760) | Mikhail Kalinin
-2018-26-09  | Move *Casper* and *BLS* milestones to Beacon chain section. Update *Block proposers* timing with 8 weeks, that is how much time it took to get it ready | Mikhail Kalinin
+2018-26-09  | Move *Casper* and *BLS* milestones to Beacon chain section. Update *Block proposers* timing with 8 weeks, that is how much time it took to get it ready. Mark *Block proposers* as completed | Mikhail Kalinin
 
 * * *
 ### Timeline:
@@ -13,13 +13,13 @@ Date        | Action                  | Author
 
    Initial stage. Addresses [Main chain changes](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view#Main-chain-changes) section of the spec omitting `prioritize(block_hash, value)` method. RANDAO seeding is being implemented here. There is a deposit contract published [here](https://github.com/ethereum/beacon_chain/blob/master/contracts/validator_registration.v.py), it might need to be improved.
 
-- [ ] **8 weeks. Block proposers**
+- [X] **8 weeks. Block proposers**
 
    Block production part of the Beacon chain, see details under [Beacon chain processing](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view#Beacon-chain-processing) section. This step implies an implementation of block import process that includes state transition, validator set shuffling and a stub for fork choice rule. Keeping real fork choice rule for the next step as [new fork choice rule](https://ethresear.ch/t/beacon-chain-casper-ffg-rpj-mini-spec/2760) tied to attesting.
 
 - [ ] **3 weeks. Attesters with primitive signature aggregation**
 
-   Introduce attesters. Update block production and processing with aggregated signature, see [details](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view#Checking-attestation-signatures). With high probability XOR'ed signatures are going to be used as a primitive aggregation scheme. When attestation is ready, stubbed fork choice rule will be replaced with a real one.
+   Introduce attesters. Update block production and processing with aggregated signature, see [details](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ?view#Checking-attestation-signatures). XOR'ed signatures are going to be used as a primitive aggregation scheme. When attestation is ready, stubbed fork choice rule will be replaced with a real one.
 
 - [ ] **2 weeks. Finality**
 
