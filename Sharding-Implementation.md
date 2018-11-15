@@ -26,7 +26,7 @@ Issue | Title | Status | PR
 :-----|:------|:-------|----
 [1190](https://github.com/ethereum/ethereumj/issues/1190) | Trivial signature aggregation | Done | [1210](https://github.com/ethereum/ethereumj/pull/1210)
 [1191](https://github.com/ethereum/ethereumj/issues/1191) | Beacon attester | Done | [1210](https://github.com/ethereum/ethereumj/pull/1210)
-[1192](https://github.com/ethereum/ethereumj/issues/1192) | Propose blocks with attestations | To Do
-[1193](https://github.com/ethereum/ethereumj/issues/1193) | Verify attestations in blocks | To Do
-[1194](https://github.com/ethereum/ethereumj/issues/1194) | Fork choice rule with attestations | To Do
+[1192](https://github.com/ethereum/ethereumj/issues/1192) | Propose blocks with attestations | Done | [1219](https://github.com/ethereum/ethereumj/pull/1219)
+[1193](https://github.com/ethereum/ethereumj/issues/1193) | Verify attestations in blocks | Done | [1219](https://github.com/ethereum/ethereumj/pull/1219)
+[1194](https://github.com/ethereum/ethereumj/issues/1194) | Fork choice rule with attestations | Done | [1219](https://github.com/ethereum/ethereumj/pull/1219)
 
