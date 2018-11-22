@@ -45,4 +45,4 @@ Date        | Action                  | Author
   - Create docker rig for sharding demo purposes
 
 * * *
-&ast; This roadmap is not final and may be changed according to changes in [Sharding 2.1](https://notes.ethereum.org/SCIg8AH5SA-O4C1G1LYZHQ) specification
+&ast; This roadmap is not final and may be changed according to changes in [Ethereum 2.0](https://github.com/ethereum/eth2.0-specs/blob/master/specs/core/0_beacon-chain.md) specification
