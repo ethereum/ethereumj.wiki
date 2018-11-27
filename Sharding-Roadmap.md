@@ -30,10 +30,6 @@ Date        | Action                  | Author
 - [ ] **3 weeks. Full signature aggregation scheme**
 
    Replace primitive signature scheme with BLS one. The description is [here](https://ethresear.ch/t/pragmatic-signature-aggregation-with-bls/2105).
-  
-- [ ] **3 weeks. Prototype of network layer**
-
-   This stage aims to get a network layer for beacon chain in as short and _determined_ time as it's possible, having no fallback into sharding network R&D. We would like to use gossipsub protocol as a transport layer solution but if there is a risk of falling in development with unpredicted time resources we will go with plan B. The plan B is to implement a modified version of ETH subprotocol which will be suitable for beacon chain data structures. The time will show us the way.
 
 ### 1+ month(s). Beta release: Wired Beacon Chain
   
