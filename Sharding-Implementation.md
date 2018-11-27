@@ -30,3 +30,13 @@ Issue | Title | Status | PR
 [1193](https://github.com/ethereum/ethereumj/issues/1193) | Verify attestations in blocks | Done | [1219](https://github.com/ethereum/ethereumj/pull/1219)
 [1194](https://github.com/ethereum/ethereumj/issues/1194) | Fork choice rule with attestations | Done | [1219](https://github.com/ethereum/ethereumj/pull/1219)
 
+#### Finality
+Issue | Title | Status | PR 
+:-----|:------|:-------|----
+[1238](https://github.com/ethereum/ethereumj/issues/1238) | Casper FFG on Beacon chain | To Do
+
+#### Full signature aggregation scheme
+Issue | Title | Status | PR 
+:-----|:------|:-------|----
+[1237](https://github.com/ethereum/ethereumj/issues/1237) | Integrate Milagro impl of BLS signature aggregation | To Do
+
