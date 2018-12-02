@@ -38,5 +38,5 @@ Issue | Title | Status | PR
 #### Full signature aggregation scheme
 Issue | Title | Status | PR 
 :-----|:------|:-------|----
-[1237](https://github.com/ethereum/ethereumj/issues/1237) | Integrate Milagro impl of BLS signature aggregation | To Do
+[1237](https://github.com/ethereum/ethereumj/issues/1237) | Integrate Milagro impl of BLS signature aggregation | On review | [1236]
 
